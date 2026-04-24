@@ -23,5 +23,5 @@ lover of cryptography and passionate for Linux, Grantee from open sats, and cade
 ---
 
 <div align="left">
-  <i>NixOS btw</i>
+  <i>I use Nix everywhere btw</i>
 </div>
